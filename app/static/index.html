@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore a small sample catalog with The Watchlist.">
+  <title>The Watchlist</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="site-header">
+      <p class="eyebrow">A learning project in search and recommendations</p>
+      <h1>The Watchlist</h1>
+      <p class="intro">Find a story to watch in our small sample catalog.</p>
+    </header>
+
+    <form id="search-form" class="search-form">
+      <label for="query">Search titles, genres, or descriptions</label>
+      <div class="search-controls">
+        <input
+          id="query"
+          name="q"
+          type="search"
+          placeholder="Try space, mystery, or restaurant"
+          autocomplete="off"
+        >
+        <button type="submit">Search</button>
+        <button id="show-all" class="secondary-button" type="button">Show all</button>
+      </div>
+    </form>
+
+    <section class="results-section" aria-labelledby="results-heading">
+      <div class="results-heading">
+        <h2 id="results-heading">Sample catalog</h2>
+        <p id="result-count" class="result-count" aria-live="polite"></p>
+      </div>
+      <div id="results" class="results-grid" aria-live="polite"></div>
+      <p id="message" class="message" role="status"></p>
+    </section>
+
+    <footer>
+      <p>All titles and availability in this demo are fictional.</p>
+    </footer>
+  </main>
+</body>
+</html>

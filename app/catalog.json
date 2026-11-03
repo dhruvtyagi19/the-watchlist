@@ -1,0 +1,110 @@
+[
+  {
+    "id": "last-signal",
+    "title": "The Last Signal",
+    "type": "Movie",
+    "year": 2023,
+    "genres": ["Science Fiction", "Mystery"],
+    "overview": "A radio astronomer hears a message that appears to describe an event before it happens.",
+    "available": true
+  },
+  {
+    "id": "harbor-of-echoes",
+    "title": "Harbor of Echoes",
+    "type": "Series",
+    "year": 2022,
+    "genres": ["Drama", "Mystery"],
+    "overview": "A coastal town revisits an old disappearance when a box of letters washes ashore.",
+    "available": true
+  },
+  {
+    "id": "paper-satellites",
+    "title": "Paper Satellites",
+    "type": "Movie",
+    "year": 2024,
+    "genres": ["Science Fiction", "Romance"],
+    "overview": "Two engineers on a quiet space station grow close while repairing a satellite network.",
+    "available": true
+  },
+  {
+    "id": "table-for-tomorrow",
+    "title": "A Table for Tomorrow",
+    "type": "Movie",
+    "year": 2021,
+    "genres": ["Comedy", "Drama"],
+    "overview": "Three siblings reopen their grandmother's neighborhood restaurant and learn to work together.",
+    "available": true
+  },
+  {
+    "id": "glass-orchard",
+    "title": "The Glass Orchard",
+    "type": "Series",
+    "year": 2020,
+    "genres": ["Fantasy", "Adventure"],
+    "overview": "A young mapmaker discovers a hidden valley where the trees preserve memories.",
+    "available": true
+  },
+  {
+    "id": "northbound",
+    "title": "Northbound",
+    "type": "Series",
+    "year": 2023,
+    "genres": ["Crime", "Thriller"],
+    "overview": "A rural detective follows a chain of clues across isolated railway towns.",
+    "available": true
+  },
+  {
+    "id": "small-hours",
+    "title": "Small Hours",
+    "type": "Movie",
+    "year": 2019,
+    "genres": ["Comedy", "Romance"],
+    "overview": "Two insomniacs meet at a late-night diner and make an unlikely plan for the future.",
+    "available": true
+  },
+  {
+    "id": "red-weather",
+    "title": "Red Weather",
+    "type": "Movie",
+    "year": 2025,
+    "genres": ["Science Fiction", "Adventure"],
+    "overview": "A rescue crew crosses a storm-covered planet to reach a stranded research team.",
+    "available": false
+  },
+  {
+    "id": "clockmakers-map",
+    "title": "The Clockmaker's Map",
+    "type": "Movie",
+    "year": 2024,
+    "genres": ["Adventure", "Family"],
+    "overview": "A curious child follows a set of mechanical clues through a city of hidden workshops.",
+    "available": true
+  },
+  {
+    "id": "after-the-monsoon",
+    "title": "After the Monsoon",
+    "type": "Series",
+    "year": 2022,
+    "genres": ["Drama", "Family"],
+    "overview": "A family returns to its hillside home and rebuilds its relationships after a long separation.",
+    "available": true
+  },
+  {
+    "id": "silent-current",
+    "title": "Silent Current",
+    "type": "Movie",
+    "year": 2023,
+    "genres": ["Thriller", "Mystery"],
+    "overview": "A marine biologist investigates strange signals beneath a research vessel.",
+    "available": true
+  },
+  {
+    "id": "borrowed-summer",
+    "title": "Borrowed Summer",
+    "type": "Movie",
+    "year": 2025,
+    "genres": ["Romance", "Drama"],
+    "overview": "A travel photographer and a local musician share one summer in a mountain town.",
+    "available": true
+  }
+]
