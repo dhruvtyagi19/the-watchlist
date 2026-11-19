@@ -2,8 +2,12 @@
 __pycache__/
 *.py[cod]
 .env
+.env.*
+!.env.example
+.data/
 .pytest_cache/
 .coverage
 htmlcov/
 .ua/intermediate/
 .ua/tmp/
+.ua/.trash-*/

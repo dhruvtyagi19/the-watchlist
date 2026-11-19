@@ -1,0 +1,82 @@
+{
+  "description": "Offline regression examples for local literal, typo, keyword and explicit theme-vocabulary retrieval. These cases do not measure embedding-based semantic search.",
+  "k": 3,
+  "cases": [
+    {
+      "id": "literal-title",
+      "query": "Paper Satellites",
+      "options": {"mode": "literal"},
+      "expected_ids": ["paper-satellites"],
+      "first_id": "paper-satellites"
+    },
+    {
+      "id": "typo-transposition",
+      "query": "spcae",
+      "options": {"mode": "fuzzy"},
+      "expected_ids": ["paper-satellites"]
+    },
+    {
+      "id": "typo-missing-letter",
+      "query": "restarant",
+      "options": {"mode": "fuzzy"},
+      "expected_ids": ["table-for-tomorrow"]
+    },
+    {
+      "id": "typo-replacement",
+      "query": "monsoom",
+      "options": {"mode": "fuzzy"},
+      "expected_ids": ["after-the-monsoon"]
+    },
+    {
+      "id": "quiet-romance-in-space",
+      "query": "a quiet love story among the stars",
+      "expected_ids": ["paper-satellites"],
+      "first_id": "paper-satellites"
+    },
+    {
+      "id": "mystery-series-filter",
+      "query": "mystery",
+      "options": {"kind": "Series"},
+      "expected_ids": ["harbor-of-echoes"]
+    },
+    {
+      "id": "family-genre-filter",
+      "query": "",
+      "options": {"genre": "Family"},
+      "expected_ids": ["clockmakers-map", "after-the-monsoon"]
+    },
+    {
+      "id": "available-science-fiction",
+      "query": "",
+      "options": {"genre": "Science Fiction", "available": true},
+      "expected_ids": ["last-signal", "paper-satellites"],
+      "excluded_ids": ["red-weather"]
+    },
+    {
+      "id": "no-result",
+      "query": "zxqvkrakenflorb",
+      "expected_ids": [],
+      "expected_empty": true
+    },
+    {
+      "id": "mystery-without-thriller",
+      "query": "mystery without thriller",
+      "expected_ids": ["last-signal", "harbor-of-echoes"],
+      "excluded_ids": ["silent-current", "northbound"]
+    },
+    {
+      "id": "exclusion-only-browse",
+      "query": "no romance",
+      "expected_ids": ["last-signal"],
+      "excluded_ids": ["paper-satellites", "small-hours", "borrowed-summer"],
+      "minimum_results": 1
+    },
+    {
+      "id": "funny-cooking-movie",
+      "query": "funny family movies about cooking",
+      "expected_ids": ["table-for-tomorrow"],
+      "first_id": "table-for-tomorrow",
+      "expected_type": "Movie"
+    }
+  ]
+}

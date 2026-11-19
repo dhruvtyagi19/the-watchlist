@@ -1,0 +1,218 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "ee93e691d8c61e28bbc784266ddcad9a0c0fb706",
+  "generatedAt": "2026-11-03T10:32:16.851Z",
+  "files": {
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "1ecb4e603ed9f17a5f8231ae8d46b3520a0172100d1934fd722bab6790bbec7d",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 143,
+      "hasStructuralAnalysis": false
+    },
+    "app/__init__.py": {
+      "filePath": "app/__init__.py",
+      "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 1,
+      "hasStructuralAnalysis": true
+    },
+    "app/catalog.json": {
+      "filePath": "app/catalog.json",
+      "contentHash": "2df23d3de843e7c92a61ca756c1367a767e187a4be3aa369c05f95094e715b04",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 111,
+      "hasStructuralAnalysis": false
+    },
+    "app/main.py": {
+      "filePath": "app/main.py",
+      "contentHash": "639203b00b7414f5f7416d3e3fdcb7182202bb6dc950e0feb350e70e84cd36dc",
+      "functions": [
+        {
+          "name": "load_catalog",
+          "params": [],
+          "returnType": "list[dict]",
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "searchable_text",
+          "params": [
+            "title"
+          ],
+          "returnType": "str",
+          "exported": true,
+          "lineCount": 9
+        },
+        {
+          "name": "is_one_typo_away",
+          "params": [
+            "query",
+            "candidate"
+          ],
+          "exported": true,
+          "lineCount": 39
+        },
+        {
+          "name": "has_typo_match",
+          "params": [
+            "title",
+            "query"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "home",
+          "params": [],
+          "exported": true,
+          "lineCount": 2
+        },
+        {
+          "name": "get_catalog",
+          "params": [],
+          "exported": true,
+          "lineCount": 3
+        },
+        {
+          "name": "search_catalog",
+          "params": [
+            "q"
+          ],
+          "exported": true,
+          "lineCount": 23
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "json",
+          "specifiers": [
+            "json"
+          ]
+        },
+        {
+          "source": "pathlib",
+          "specifiers": [
+            "Path"
+          ]
+        },
+        {
+          "source": "fastapi",
+          "specifiers": [
+            "FastAPI"
+          ]
+        },
+        {
+          "source": "fastapi.responses",
+          "specifiers": [
+            "FileResponse"
+          ]
+        },
+        {
+          "source": "fastapi.staticfiles",
+          "specifiers": [
+            "StaticFiles"
+          ]
+        }
+      ],
+      "exports": [
+        "load_catalog",
+        "searchable_text",
+        "is_one_typo_away",
+        "has_typo_match",
+        "home",
+        "get_catalog",
+        "search_catalog"
+      ],
+      "totalLines": 117,
+      "hasStructuralAnalysis": true
+    },
+    "app/static/app.js": {
+      "filePath": "app/static/app.js",
+      "contentHash": "b7cd7d8bee5717f1533063ad4556efd3e33bb3c19880c541c3bad70ad8bcec48",
+      "functions": [
+        {
+          "name": "createTextElement",
+          "params": [
+            "tagName",
+            "className",
+            "text"
+          ],
+          "exported": false,
+          "lineCount": 6
+        },
+        {
+          "name": "renderTitles",
+          "params": [
+            "titles"
+          ],
+          "exported": false,
+          "lineCount": 22
+        },
+        {
+          "name": "searchTitles",
+          "params": [
+            "query"
+          ],
+          "exported": false,
+          "lineCount": 20
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 70,
+      "hasStructuralAnalysis": true
+    },
+    "app/static/index.html": {
+      "filePath": "app/static/index.html",
+      "contentHash": "24f79c603765b69b7b82f43d5e88f67590f440a43afb5f4505a1b3147f147606",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 49,
+      "hasStructuralAnalysis": false
+    },
+    "app/static/styles.css": {
+      "filePath": "app/static/styles.css",
+      "contentHash": "565a57938a08896c1ee696258adb0e3ddae9035af62b68d402dfef31070de617",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 192,
+      "hasStructuralAnalysis": false
+    },
+    "docs/learning-log.md": {
+      "filePath": "docs/learning-log.md",
+      "contentHash": "166c2f9fa73da1934cae03b23afd153e6a2aa02f27786f6fecf34df4bb46b799",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 12,
+      "hasStructuralAnalysis": false
+    },
+    "requirements.txt": {
+      "filePath": "requirements.txt",
+      "contentHash": "e9af2913de609d1de45b2fbab270c5a77281543c4dab6d1dd182f221fd04f683",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 3,
+      "hasStructuralAnalysis": false
+    }
+  }
+}

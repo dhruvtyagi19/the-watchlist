@@ -4,107 +4,448 @@
     "title": "The Last Signal",
     "type": "Movie",
     "year": 2023,
-    "genres": ["Science Fiction", "Mystery"],
+    "genres": [
+      "Science Fiction",
+      "Mystery"
+    ],
     "overview": "A radio astronomer hears a message that appears to describe an event before it happens.",
-    "available": true
+    "available": true,
+    "rating": 8.7,
+    "runtime_minutes": 112,
+    "seasons": null,
+    "moods": [
+      "mysterious",
+      "cerebral",
+      "tense"
+    ],
+    "themes": [
+      "radio astronomy",
+      "messages from space",
+      "signals",
+      "predicting the future",
+      "time",
+      "scientific discovery",
+      "cosmos",
+      "puzzle"
+    ],
+    "cast": [
+      "Elena Voss",
+      "Dev Malik",
+      "Mara Keene"
+    ],
+    "director": "Mira Solano",
+    "franchise": null,
+    "poster": "/static/art/last-signal.svg"
   },
   {
     "id": "harbor-of-echoes",
     "title": "Harbor of Echoes",
     "type": "Series",
     "year": 2022,
-    "genres": ["Drama", "Mystery"],
+    "genres": [
+      "Drama",
+      "Mystery"
+    ],
     "overview": "A coastal town revisits an old disappearance when a box of letters washes ashore.",
-    "available": true
+    "available": true,
+    "rating": 8.3,
+    "runtime_minutes": null,
+    "seasons": 2,
+    "moods": [
+      "atmospheric",
+      "slow-burn",
+      "emotional"
+    ],
+    "themes": [
+      "coastal town",
+      "cold case",
+      "disappearance",
+      "family secrets",
+      "letters",
+      "grief",
+      "small-town community"
+    ],
+    "cast": [
+      "Mara Keene",
+      "Tomas Arden",
+      "Nila Ward"
+    ],
+    "director": "Jonah Vale",
+    "franchise": null,
+    "poster": "/static/art/harbor-of-echoes.svg"
   },
   {
     "id": "paper-satellites",
     "title": "Paper Satellites",
     "type": "Movie",
     "year": 2024,
-    "genres": ["Science Fiction", "Romance"],
+    "genres": [
+      "Science Fiction",
+      "Romance"
+    ],
     "overview": "Two engineers on a quiet space station grow close while repairing a satellite network.",
-    "available": true
+    "available": true,
+    "rating": 8.8,
+    "runtime_minutes": 108,
+    "seasons": null,
+    "moods": [
+      "quiet",
+      "romantic",
+      "hopeful",
+      "gentle"
+    ],
+    "themes": [
+      "space station",
+      "astronauts",
+      "engineering",
+      "loneliness",
+      "human connection",
+      "love among the stars",
+      "orbit",
+      "repairing satellites"
+    ],
+    "cast": [
+      "Lea Arden",
+      "Ivo Reed",
+      "Sera Bloom"
+    ],
+    "director": "Leena Rao",
+    "franchise": null,
+    "poster": "/static/art/paper-satellites.svg"
   },
   {
     "id": "table-for-tomorrow",
     "title": "A Table for Tomorrow",
     "type": "Movie",
     "year": 2021,
-    "genres": ["Comedy", "Drama"],
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
     "overview": "Three siblings reopen their grandmother's neighborhood restaurant and learn to work together.",
-    "available": true
+    "available": true,
+    "rating": 8.1,
+    "runtime_minutes": 102,
+    "seasons": null,
+    "moods": [
+      "warm",
+      "funny",
+      "comforting"
+    ],
+    "themes": [
+      "cooking",
+      "food",
+      "restaurant",
+      "siblings",
+      "found family",
+      "starting over",
+      "community",
+      "second chances"
+    ],
+    "cast": [
+      "Nila Ward",
+      "Jo Lark",
+      "Dev Malik"
+    ],
+    "director": "Anika Sen",
+    "franchise": null,
+    "poster": "/static/art/table-for-tomorrow.svg"
   },
   {
     "id": "glass-orchard",
     "title": "The Glass Orchard",
     "type": "Series",
     "year": 2020,
-    "genres": ["Fantasy", "Adventure"],
+    "genres": [
+      "Fantasy",
+      "Adventure"
+    ],
     "overview": "A young mapmaker discovers a hidden valley where the trees preserve memories.",
-    "available": true
+    "available": true,
+    "rating": 8.6,
+    "runtime_minutes": null,
+    "seasons": 3,
+    "moods": [
+      "wondrous",
+      "dreamlike",
+      "escapist"
+    ],
+    "themes": [
+      "magical forest",
+      "memories",
+      "hidden world",
+      "mapmaking",
+      "coming of age",
+      "nature",
+      "fantasy quest"
+    ],
+    "cast": [
+      "Emi Rowan",
+      "Luca Marin",
+      "Anya Reed"
+    ],
+    "director": "Rowan Hale",
+    "franchise": "Atlas of Hidden Worlds",
+    "poster": "/static/art/glass-orchard.svg"
   },
   {
     "id": "northbound",
     "title": "Northbound",
     "type": "Series",
     "year": 2023,
-    "genres": ["Crime", "Thriller"],
+    "genres": [
+      "Crime",
+      "Thriller"
+    ],
     "overview": "A rural detective follows a chain of clues across isolated railway towns.",
-    "available": true
+    "available": true,
+    "rating": 8.5,
+    "runtime_minutes": null,
+    "seasons": 2,
+    "moods": [
+      "gritty",
+      "suspenseful",
+      "dark"
+    ],
+    "themes": [
+      "detective",
+      "crime investigation",
+      "railway",
+      "isolated towns",
+      "clues",
+      "conspiracy",
+      "rural noir"
+    ],
+    "cast": [
+      "Tomas Arden",
+      "Ren Ito",
+      "Ellis Shaw"
+    ],
+    "director": "Jonah Vale",
+    "franchise": null,
+    "poster": "/static/art/northbound.svg"
   },
   {
     "id": "small-hours",
     "title": "Small Hours",
     "type": "Movie",
     "year": 2019,
-    "genres": ["Comedy", "Romance"],
+    "genres": [
+      "Comedy",
+      "Romance"
+    ],
     "overview": "Two insomniacs meet at a late-night diner and make an unlikely plan for the future.",
-    "available": true
+    "available": true,
+    "rating": 7.9,
+    "runtime_minutes": 98,
+    "seasons": null,
+    "moods": [
+      "funny",
+      "intimate",
+      "bittersweet"
+    ],
+    "themes": [
+      "insomnia",
+      "late-night diner",
+      "strangers becoming friends",
+      "romantic connection",
+      "conversation",
+      "night in the city",
+      "hope"
+    ],
+    "cast": [
+      "Ivo Reed",
+      "Eden Sloane",
+      "Jo Lark"
+    ],
+    "director": "Leena Rao",
+    "franchise": null,
+    "poster": "/static/art/small-hours.svg"
   },
   {
     "id": "red-weather",
     "title": "Red Weather",
     "type": "Movie",
     "year": 2025,
-    "genres": ["Science Fiction", "Adventure"],
+    "genres": [
+      "Science Fiction",
+      "Adventure"
+    ],
     "overview": "A rescue crew crosses a storm-covered planet to reach a stranded research team.",
-    "available": false
+    "available": false,
+    "rating": 8.2,
+    "runtime_minutes": 122,
+    "seasons": null,
+    "moods": [
+      "intense",
+      "adventurous",
+      "urgent"
+    ],
+    "themes": [
+      "space rescue",
+      "survival",
+      "hostile planet",
+      "extreme weather",
+      "teamwork",
+      "stranded explorers",
+      "science expedition"
+    ],
+    "cast": [
+      "Dev Malik",
+      "Sera Bloom",
+      "Ivo Reed"
+    ],
+    "director": "Mira Solano",
+    "franchise": null,
+    "poster": "/static/art/red-weather.svg"
   },
   {
     "id": "clockmakers-map",
     "title": "The Clockmaker's Map",
     "type": "Movie",
     "year": 2024,
-    "genres": ["Adventure", "Family"],
+    "genres": [
+      "Adventure",
+      "Family"
+    ],
     "overview": "A curious child follows a set of mechanical clues through a city of hidden workshops.",
-    "available": true
+    "available": true,
+    "rating": 8.0,
+    "runtime_minutes": 101,
+    "seasons": null,
+    "moods": [
+      "playful",
+      "wondrous",
+      "family-friendly"
+    ],
+    "themes": [
+      "puzzle",
+      "treasure hunt",
+      "city adventure",
+      "mechanical inventions",
+      "childhood curiosity",
+      "family adventure",
+      "hidden workshops"
+    ],
+    "cast": [
+      "Emi Rowan",
+      "Ellis Shaw",
+      "Sera Bloom"
+    ],
+    "director": "Rowan Hale",
+    "franchise": "Atlas of Hidden Worlds",
+    "poster": "/static/art/clockmakers-map.svg"
   },
   {
     "id": "after-the-monsoon",
     "title": "After the Monsoon",
     "type": "Series",
     "year": 2022,
-    "genres": ["Drama", "Family"],
+    "genres": [
+      "Drama",
+      "Family"
+    ],
     "overview": "A family returns to its hillside home and rebuilds its relationships after a long separation.",
-    "available": true
+    "available": true,
+    "rating": 8.4,
+    "runtime_minutes": null,
+    "seasons": 1,
+    "moods": [
+      "reflective",
+      "heartwarming",
+      "emotional"
+    ],
+    "themes": [
+      "family reunion",
+      "homecoming",
+      "healing",
+      "rebuilding relationships",
+      "second chances",
+      "mountain home",
+      "belonging"
+    ],
+    "cast": [
+      "Anya Reed",
+      "Jo Lark",
+      "Eden Sloane"
+    ],
+    "director": "Anika Sen",
+    "franchise": null,
+    "poster": "/static/art/after-the-monsoon.svg"
   },
   {
     "id": "silent-current",
     "title": "Silent Current",
     "type": "Movie",
     "year": 2023,
-    "genres": ["Thriller", "Mystery"],
+    "genres": [
+      "Thriller",
+      "Mystery"
+    ],
     "overview": "A marine biologist investigates strange signals beneath a research vessel.",
-    "available": true
+    "available": true,
+    "rating": 8.1,
+    "runtime_minutes": 113,
+    "seasons": null,
+    "moods": [
+      "eerie",
+      "tense",
+      "mysterious"
+    ],
+    "themes": [
+      "ocean",
+      "underwater mystery",
+      "marine biology",
+      "strange signals",
+      "research vessel",
+      "isolation",
+      "scientific investigation"
+    ],
+    "cast": [
+      "Elena Voss",
+      "Luca Marin",
+      "Ren Ito"
+    ],
+    "director": "Mira Solano",
+    "franchise": null,
+    "poster": "/static/art/silent-current.svg"
   },
   {
     "id": "borrowed-summer",
     "title": "Borrowed Summer",
     "type": "Movie",
     "year": 2025,
-    "genres": ["Romance", "Drama"],
+    "genres": [
+      "Romance",
+      "Drama"
+    ],
     "overview": "A travel photographer and a local musician share one summer in a mountain town.",
-    "available": true
+    "available": true,
+    "rating": 7.8,
+    "runtime_minutes": 104,
+    "seasons": null,
+    "moods": [
+      "tender",
+      "sunlit",
+      "bittersweet"
+    ],
+    "themes": [
+      "summer romance",
+      "mountains",
+      "music",
+      "travel",
+      "photography",
+      "creative life",
+      "brief connection",
+      "belonging"
+    ],
+    "cast": [
+      "Lea Arden",
+      "Nila Ward",
+      "Eden Sloane"
+    ],
+    "director": "Leena Rao",
+    "franchise": null,
+    "poster": "/static/art/borrowed-summer.svg"
   }
 ]

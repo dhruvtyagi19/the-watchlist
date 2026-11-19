@@ -1,0 +1,7 @@
+# Optional service/framework integrations; the local catalog works without them.
+openai>=2.0,<3.0
+pinecone>=10.0,<11.0
+neo4j>=6.0,<7.0
+langchain-core>=1.0,<2.0
+langgraph>=1.0,<2.0
+langsmith>=0.4,<1.0

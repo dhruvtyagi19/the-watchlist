@@ -3,46 +3,78 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Explore a small sample catalog with The Watchlist.">
-  <title>The Watchlist</title>
+  <meta name="theme-color" content="#101210">
+  <meta name="description" content="Find your next story. Explore a fictional collection of films and series, follow your mood, and make a watchlist of your own.">
+  <link rel="icon" type="image/svg+xml" href="/static/art/mark.svg">
+  <title>The Watchlist — Find your next story</title>
   <link rel="stylesheet" href="/static/styles.css">
   <script src="/static/app.js" defer></script>
 </head>
 <body>
-  <main class="page">
-    <header class="site-header">
-      <p class="eyebrow">A learning project in search and recommendations</p>
-      <h1>The Watchlist</h1>
-      <p class="intro">Find a story to watch in our small sample catalog.</p>
-    </header>
-
-    <form id="search-form" class="search-form">
-      <label for="query">Search titles, genres, or descriptions</label>
-      <div class="search-controls">
-        <input
-          id="query"
-          name="q"
-          type="search"
-          placeholder="Try space, mystery, or restaurant"
-          autocomplete="off"
-        >
-        <button type="submit">Search</button>
-        <button id="show-all" class="secondary-button" type="button">Show all</button>
+  <a class="skip-link" href="#main-content">Skip to stories</a>
+  <svg class="icon-library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.7"/><path d="m16 16 4.8 4.8"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24"><path d="m12 3 2.7 6.3L21 12l-6.3 2.7L12 21l-2.7-6.3L3 12l6.3-2.7Z"/></symbol>
+    <symbol id="icon-heart" viewBox="0 0 24 24"><path d="M20.4 5.6a5.2 5.2 0 0 0-7.4 0l-1 1-1-1a5.2 5.2 0 0 0-7.4 7.4L12 21l8.4-8a5.2 5.2 0 0 0 0-7.4Z"/></symbol>
+    <symbol id="icon-chevron" viewBox="0 0 24 24"><path d="m8 5 7 7-7 7"/></symbol>
+  </svg>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="The Watchlist home"><span class="brand-mark" aria-hidden="true">w<span>.</span></span><span class="brand-name">the watchlist<span class="brand-dot">.</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-view="discover" aria-current="page">Discover</button>
+      <button class="nav-link" data-view="watchlist">My list <span id="watchlist-count" class="nav-count">0</span></button>
+      <button class="nav-link" data-view="recommendations">For you</button>
+    </nav>
+    <button class="profile-button" id="profile-button" aria-label="Edit your profile and preferences"><span id="avatar" class="avatar">M</span><span id="profile-name">Movie lover</span><span class="profile-arrow" aria-hidden="true">⌄</span></button>
+  </header>
+  <main id="main-content">
+    <div id="app-error" class="app-error page-width" role="alert" hidden></div>
+    <section id="hero" class="hero" aria-labelledby="hero-title" hidden>
+      <img id="hero-image" class="hero-image" src="/static/art/last-signal-hero.svg" alt="" fetchpriority="high">
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-content page-width">
+        <p class="eyebrow"><span class="live-dot" aria-hidden="true"></span> A STORY WORTH FINDING</p>
+        <p class="hero-kicker" id="hero-kicker">THE WATCHLIST COLLECTION</p>
+        <h1 id="hero-title">The Last Signal</h1>
+        <p class="hero-meta" id="hero-meta"></p>
+        <p id="hero-overview" class="hero-overview"></p>
+        <div class="hero-actions"><button id="hero-details" class="button button-light">Explore the story <svg class="icon"><use href="#icon-arrow"/></svg></button><button id="hero-save" class="button button-glass" data-save-id="last-signal"><svg class="icon"><use href="#icon-plus"/></svg><span>My list</span></button></div>
+        <div class="hero-bottom"><span>01 <span class="hero-rule" aria-hidden="true"></span> 12</span><span>FICTIONAL STORIES. REAL DISCOVERY.</span></div>
       </div>
-    </form>
-
-    <section class="results-section" aria-labelledby="results-heading">
-      <div class="results-heading">
-        <h2 id="results-heading">Sample catalog</h2>
-        <p id="result-count" class="result-count" aria-live="polite"></p>
-      </div>
-      <div id="results" class="results-grid" aria-live="polite"></div>
-      <p id="message" class="message" role="status"></p>
     </section>
-
-    <footer>
-      <p>All titles and availability in this demo are fictional.</p>
-    </footer>
+    <div class="page-width content-wrap">
+      <section class="discovery-search" aria-labelledby="search-heading">
+        <div class="search-intro"><div><p class="eyebrow muted-eyebrow">LESS SCROLLING. MORE STORIES.</p><h2 id="search-heading">What are you in the mood for?</h2></div><p class="collection-label">A small collection.<br>Endless places to get lost.</p></div>
+        <form id="search-form" class="search-form" role="search">
+          <label class="sr-only" for="query">Search titles, themes, genres, or a mood</label>
+          <svg class="icon search-icon"><use href="#icon-search"/></svg>
+          <input id="query" name="q" type="search" placeholder="A small-town mystery, an escape to space…" autocomplete="off" maxlength="500">
+          <button class="button button-coral" type="submit">Find a story <svg class="icon"><use href="#icon-arrow"/></svg></button>
+        </form>
+        <div class="mood-row" aria-label="Search inspiration"><span>Try a feeling</span><button class="mood-chip" data-query="mystery">Keep me guessing</button><button class="mood-chip" data-query="space">Out of this world</button><button class="mood-chip" data-query="family">Something familiar</button><button class="mood-chip" data-query="romance">A little connection</button></div>
+      </section>
+      <section id="catalog-section" aria-labelledby="view-heading">
+        <div class="catalog-toolbar"><div class="type-tabs" role="group" aria-label="Story type"><button data-type="" class="type-tab selected" aria-pressed="true">All stories</button><button data-type="Movie" class="type-tab" aria-pressed="false">Films</button><button data-type="Series" class="type-tab" aria-pressed="false">Series</button></div><div class="filter-controls"><label class="sr-only" for="genre-filter">Filter by genre</label><select id="genre-filter"><option value="">Every genre</option></select><label class="available-filter"><input id="available-filter" type="checkbox"><span>Available in demo</span></label><label class="sr-only" for="sort-filter">Sort stories</label><select id="sort-filter"><option value="relevance">Recommended</option><option value="year">Newest first</option><option value="rating">Demo score</option></select></div></div>
+        <div class="section-heading"><div><p id="view-eyebrow" class="eyebrow muted-eyebrow">YOUR NEXT GOOD FIND</p><h2 id="view-heading">A world of stories</h2><p id="view-description" class="section-description">A few favorites from our fictional collection.</p></div><p id="result-count" class="result-count" aria-live="polite"></p></div>
+        <p id="message" class="message" role="status"></p>
+        <div id="browse-content"></div>
+        <div id="results" class="results-grid" aria-busy="false" hidden></div>
+        <div id="empty-state" class="empty-state" hidden><span class="empty-symbol" aria-hidden="true">✧</span><h3 id="empty-title">A new story is around the corner.</h3><p id="empty-copy">Try another genre, theme, or a few different words.</p><button id="reset-search" class="button button-outline">Explore the collection <svg class="icon"><use href="#icon-arrow"/></svg></button></div>
+      </section>
+      <section id="guide" class="guide-panel" aria-labelledby="guide-heading" hidden>
+        <div class="guide-top"><div class="guide-label"><span class="guide-symbol" aria-hidden="true">✧</span><div><p id="guide-kind" class="eyebrow muted-eyebrow">CATALOG GUIDE</p><h2 id="guide-heading">A little help choosing.</h2></div></div><button id="explain-button" class="button button-outline">Explain these picks <svg class="icon"><use href="#icon-spark"/></svg></button></div>
+        <p id="guide-intro" class="guide-intro">Get an explanation grounded in the stories from this collection.</p><div id="guide-answer" class="guide-answer" aria-live="polite"></div><div id="guide-citations" class="guide-citations"></div><p id="guide-warning" class="guide-warning"></p>
+      </section>
+      <details id="search-details" class="search-details"><summary>Behind the search <span aria-hidden="true">↗</span></summary><div class="search-details-body"><p class="details-intro">Follow how your query reaches the catalog. Local matches and catalog summaries work immediately; connected models add embeddings and generated explanations.</p><p id="search-method" class="search-method"></p><ol id="trace-list" class="trace-list"></ol><div class="lab-options"><label for="pipeline-engine">Explanation workflow</label><select id="pipeline-engine"><option value="manual">Manual pipeline</option><option value="langchain" disabled>LangChain</option><option value="langgraph" disabled>LangGraph</option></select><label for="retrieval-mode">Retrieval</label><select id="retrieval-mode"><option value="hybrid">Combined search</option><option value="literal">Literal text</option><option value="fuzzy">Typo tolerant</option><option value="semantic" disabled>Semantic embeddings</option></select></div><div id="service-status" class="service-status"></div><a href="/docs" target="_blank" rel="noopener">Explore the API documentation <span aria-hidden="true">↗</span></a></div></details>
+      <footer class="site-footer"><a class="brand footer-brand" href="/">the watchlist<span class="brand-dot">.</span></a><p>Made for the joy of finding your next story.</p><p class="fictional-note">All titles, artwork, scores, people, and availability are fictional. A learning project inspired by streaming discovery.</p></footer>
+    </div>
   </main>
+  <dialog id="title-dialog" class="title-dialog" aria-labelledby="detail-title"><button class="dialog-close" aria-label="Close story details" data-close="title-dialog"><svg class="icon"><use href="#icon-close"/></svg></button><div id="detail-content" class="detail-content"></div></dialog>
+  <dialog id="profile-dialog" class="profile-dialog" aria-labelledby="profile-heading"><button class="dialog-close" aria-label="Close preferences" data-close="profile-dialog"><svg class="icon"><use href="#icon-close"/></svg></button><form id="profile-form"><p class="eyebrow muted-eyebrow">MAKE YOURSELF AT HOME</p><h2 id="profile-heading">Your kind of stories.</h2><p class="profile-intro">Shape your recommendations with a few favorites. This is one local demo profile, saved on this app server.</p><label for="display-name">What should we call you?</label><input id="display-name" maxlength="40" required autocomplete="nickname"><fieldset><legend>Your favorite genres</legend><div id="genre-preferences" class="genre-preferences"></div></fieldset><label for="preferred-type">You usually reach for</label><select id="preferred-type"><option value="">A bit of everything</option><option value="Movie">Films</option><option value="Series">Series</option></select><label class="profile-check"><input id="hide-unavailable" type="checkbox"> Hide stories unavailable in the demo</label><p id="profile-error" class="form-error" role="alert"></p><button id="save-profile" class="button button-coral" type="submit">Save my preferences <svg class="icon"><use href="#icon-arrow"/></svg></button></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

@@ -1,0 +1,652 @@
+{
+  "version": "1.0.0",
+  "project": {
+    "name": "The Watchlist",
+    "languages": [
+      "css",
+      "html",
+      "javascript",
+      "json",
+      "markdown",
+      "python",
+      "txt"
+    ],
+    "frameworks": [
+      "FastAPI",
+      "Uvicorn"
+    ],
+    "description": "A beginner-friendly learning project for building a movie and TV discovery app. It uses a small fictional catalog and a simple browser interface to add search, recommendations, LLMs, and RAG one concept at a time.",
+    "analyzedAt": "2026-11-03T10:31:46.221Z",
+    "gitCommitHash": "ee93e691d8c61e28bbc784266ddcad9a0c0fb706"
+  },
+  "nodes": [
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Introduces The Watchlist, explains local setup and API routes, and describes the current literal and typo-tolerant search behavior and learning roadmap.",
+      "tags": [
+        "documentation",
+        "entry-point",
+        "setup",
+        "api-reference"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:app/__init__.py",
+      "type": "file",
+      "name": "__init__.py",
+      "filePath": "app/__init__.py",
+      "summary": "Empty package initializer marking the app directory as a Python package.",
+      "tags": [
+        "python",
+        "package",
+        "initialization"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:app/catalog.json",
+      "type": "config",
+      "name": "catalog.json",
+      "filePath": "app/catalog.json",
+      "summary": "Stores twelve fictional movie and series records, including titles, genres, years, descriptions, and demo availability.",
+      "tags": [
+        "configuration",
+        "sample-data",
+        "catalog",
+        "json"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:app/main.py",
+      "type": "file",
+      "name": "main.py",
+      "filePath": "app/main.py",
+      "summary": "Defines the FastAPI application and catalog endpoints, loading fictional records from JSON and handling literal search with a one-typo fallback.",
+      "tags": [
+        "entry-point",
+        "api-handler",
+        "search",
+        "fastapi"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:app/static/app.js",
+      "type": "file",
+      "name": "app.js",
+      "filePath": "app/static/app.js",
+      "summary": "Handles browser search submissions, requests results from the API, and renders catalog cards and status messages.",
+      "tags": [
+        "browser-ui",
+        "api-client",
+        "search",
+        "rendering"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:app/static/index.html",
+      "type": "file",
+      "name": "index.html",
+      "filePath": "app/static/index.html",
+      "summary": "Provides the Watchlist page structure, including the search form, results area, status messages, and links to its JavaScript and CSS assets.",
+      "tags": [
+        "browser-ui",
+        "markup",
+        "search-form",
+        "accessibility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:app/static/styles.css",
+      "type": "file",
+      "name": "styles.css",
+      "filePath": "app/static/styles.css",
+      "summary": "Styles the dark Watchlist interface, result cards, search controls, focus states, and responsive mobile layout.",
+      "tags": [
+        "browser-ui",
+        "styling",
+        "responsive-layout",
+        "css"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/learning-log.md",
+      "type": "document",
+      "name": "learning-log.md",
+      "filePath": "docs/learning-log.md",
+      "summary": "Records the initial choice to use a local fictional JSON catalog and notes that verification and problems have not yet been logged.",
+      "tags": [
+        "documentation",
+        "learning-log",
+        "project-decisions"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:requirements.txt",
+      "type": "document",
+      "name": "requirements.txt",
+      "filePath": "requirements.txt",
+      "summary": "Lists FastAPI and Uvicorn, the Python packages required to run the starter web application.",
+      "tags": [
+        "documentation",
+        "dependencies",
+        "python",
+        "setup"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:app/main.py:load_catalog",
+      "type": "function",
+      "name": "load_catalog",
+      "filePath": "app/main.py",
+      "lineRange": [
+        18,
+        19
+      ],
+      "summary": "Reads the local catalog file as UTF-8 JSON and returns its records as Python data.",
+      "tags": [
+        "data-loading",
+        "json",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:app/main.py:searchable_text",
+      "type": "function",
+      "name": "searchable_text",
+      "filePath": "app/main.py",
+      "lineRange": [
+        22,
+        30
+      ],
+      "summary": "Combines a title's name, type, year, genres, and overview into case-folded text for search comparisons.",
+      "tags": [
+        "search",
+        "text-processing",
+        "normalization",
+        "utility"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:app/main.py:is_one_typo_away",
+      "type": "function",
+      "name": "is_one_typo_away",
+      "filePath": "app/main.py",
+      "lineRange": [
+        33,
+        71
+      ],
+      "summary": "Checks whether two strings are identical or differ by one insertion, deletion, replacement, or adjacent-letter swap.",
+      "tags": [
+        "fuzzy-search",
+        "typo-tolerance",
+        "string-comparison"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:app/main.py:has_typo_match",
+      "type": "function",
+      "name": "has_typo_match",
+      "filePath": "app/main.py",
+      "lineRange": [
+        74,
+        79
+      ],
+      "summary": "Splits a title's searchable text into words and returns whether any word is within one typo of the query.",
+      "tags": [
+        "fuzzy-search",
+        "tokenization",
+        "search"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:app/main.py:home",
+      "type": "function",
+      "name": "home",
+      "filePath": "app/main.py",
+      "lineRange": [
+        83,
+        84
+      ],
+      "summary": "Serves the static HTML page for the root route.",
+      "tags": [
+        "route-handler",
+        "html-response",
+        "fastapi"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:app/main.py:get_catalog",
+      "type": "function",
+      "name": "get_catalog",
+      "filePath": "app/main.py",
+      "lineRange": [
+        88,
+        90
+      ],
+      "summary": "Loads the complete catalog and returns it with a record count from the catalog API route.",
+      "tags": [
+        "api-handler",
+        "catalog",
+        "fastapi"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:app/main.py:search_catalog",
+      "type": "function",
+      "name": "search_catalog",
+      "filePath": "app/main.py",
+      "lineRange": [
+        94,
+        116
+      ],
+      "summary": "Normalizes the query, returns all records for an empty query, prefers literal matches, and uses one-typo fallback for eligible single-word searches with no exact results.",
+      "tags": [
+        "api-handler",
+        "search",
+        "fuzzy-search",
+        "fastapi"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:app/static/app.js:renderTitles",
+      "type": "function",
+      "name": "renderTitles",
+      "filePath": "app/static/app.js",
+      "lineRange": [
+        15,
+        36
+      ],
+      "summary": "Replaces the current results with title cards and updates the displayed result count.",
+      "tags": [
+        "rendering",
+        "dom",
+        "browser-ui"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:app/static/app.js:searchTitles",
+      "type": "function",
+      "name": "searchTitles",
+      "filePath": "app/static/app.js",
+      "lineRange": [
+        38,
+        57
+      ],
+      "summary": "Requests search results from the API, renders successful responses, and displays loading, empty-result, or error messages.",
+      "tags": [
+        "api-client",
+        "search",
+        "async",
+        "browser-ui"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:load_catalog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:searchable_text",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:is_one_typo_away",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:has_typo_match",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:home",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:get_catalog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:search_catalog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:load_catalog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:searchable_text",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:is_one_typo_away",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:has_typo_match",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:home",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:get_catalog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "function:app/main.py:search_catalog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:app/static/app.js",
+      "target": "function:app/static/app.js:renderTitles",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:app/static/app.js",
+      "target": "function:app/static/app.js:searchTitles",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "function:app/main.py:get_catalog",
+      "target": "function:app/main.py:load_catalog",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:app/main.py:has_typo_match",
+      "target": "function:app/main.py:searchable_text",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:app/main.py:has_typo_match",
+      "target": "function:app/main.py:is_one_typo_away",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:app/main.py:search_catalog",
+      "target": "function:app/main.py:load_catalog",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:app/main.py:search_catalog",
+      "target": "function:app/main.py:searchable_text",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:app/main.py:search_catalog",
+      "target": "function:app/main.py:has_typo_match",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:app/static/app.js:searchTitles",
+      "target": "function:app/static/app.js:renderTitles",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:app/static/app.js:searchTitles",
+      "target": "function:app/main.py:search_catalog",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:app/main.py",
+      "target": "config:app/catalog.json",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:app/static/index.html",
+      "target": "file:app/static/app.js",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:app/static/index.html",
+      "target": "file:app/static/styles.css",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:app/main.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:app/static/app.js",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:app/static/index.html",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:app/static/styles.css",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "config:app/catalog.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:requirements.txt",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/learning-log.md",
+      "target": "config:app/catalog.json",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:requirements.txt",
+      "target": "file:app/main.py",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ],
+  "layers": [
+    {
+      "id": "layer:application",
+      "name": "Application",
+      "description": "Contains the FastAPI backend, fictional catalog, and browser assets that deliver The Watchlist search experience.",
+      "nodeIds": [
+        "file:app/__init__.py",
+        "config:app/catalog.json",
+        "file:app/main.py",
+        "file:app/static/app.js",
+        "file:app/static/index.html",
+        "file:app/static/styles.css"
+      ]
+    },
+    {
+      "id": "layer:documentation",
+      "name": "Documentation and Learning",
+      "description": "Explains the project's purpose, setup, API behavior, design decisions, and learning roadmap.",
+      "nodeIds": [
+        "document:README.md",
+        "document:docs/learning-log.md"
+      ]
+    },
+    {
+      "id": "layer:project-setup",
+      "name": "Project Setup",
+      "description": "Lists the Python packages needed to install and run the application.",
+      "nodeIds": [
+        "document:requirements.txt"
+      ]
+    }
+  ],
+  "tour": [
+    {
+      "order": 1,
+      "title": "Project Overview",
+      "description": "Start with the README to learn what The Watchlist does, how to run it, and which search behaviors are already implemented. It also lays out the learning roadmap, giving context for the application, documentation, and setup layers explored next.",
+      "nodeIds": [
+        "document:README.md"
+      ]
+    },
+    {
+      "order": 2,
+      "title": "Setup and Learning",
+      "description": "The README introduces how to start the app; requirements.txt names FastAPI and Uvicorn, the Python packages needed for that setup. The learning log records the choice of a local fictional catalog, which leads into the data the application searches.",
+      "nodeIds": [
+        "document:requirements.txt",
+        "document:docs/learning-log.md"
+      ]
+    },
+    {
+      "order": 3,
+      "title": "Catalog Data",
+      "description": "The catalog contains twelve fictional movie and series records with titles, genres, years, descriptions, and demo availability. This local JSON data gives the backend a small, understandable collection to return and search before the project explores more advanced discovery techniques.",
+      "nodeIds": [
+        "config:app/catalog.json"
+      ]
+    },
+    {
+      "order": 4,
+      "title": "FastAPI Backend",
+      "description": "Building on the catalog from the previous step, main.py defines the FastAPI app and its routes: the root route serves the page, the catalog route returns records, and the search route handles queries. The load_catalog helper reads the JSON file, while search_catalog prefers literal matches and applies the typo fallback when eligible.",
+      "nodeIds": [
+        "file:app/main.py",
+        "function:app/main.py:load_catalog",
+        "function:app/main.py:home",
+        "function:app/main.py:get_catalog",
+        "function:app/main.py:search_catalog"
+      ],
+      "languageLesson": "FastAPI uses Python decorators such as @app.get to associate a function with an HTTP route; the function's return value becomes the route response."
+    },
+    {
+      "order": 5,
+      "title": "Typo Tolerance",
+      "description": "Within the backend search flow, searchable_text creates comparable text from a title's fields, and the typo helpers decide whether a query is close enough to one of its words. The fallback is deliberately limited to a single-word query with no literal results, making it a focused next step after understanding ordinary search.",
+      "nodeIds": [
+        "function:app/main.py:searchable_text",
+        "function:app/main.py:is_one_typo_away",
+        "function:app/main.py:has_typo_match"
+      ]
+    },
+    {
+      "order": 6,
+      "title": "Browser Search Flow",
+      "description": "The backend returns results to the browser, where index.html provides the search form and results area and app.js handles submissions. The JavaScript requests the API, then renders returned title cards or updates the page with loading, empty-result, and error messages.",
+      "nodeIds": [
+        "file:app/static/index.html",
+        "file:app/static/app.js",
+        "function:app/static/app.js:searchTitles",
+        "function:app/static/app.js:renderTitles"
+      ]
+    },
+    {
+      "order": 7,
+      "title": "Visual Presentation",
+      "description": "After the page structure and search behavior are clear, styles.css explains how the interface presents them: it styles the dark theme, result cards, search controls, focus states, and responsive mobile layout. This completes the path from catalog data through the API and browser to the experience a person sees.",
+      "nodeIds": [
+        "file:app/static/styles.css"
+      ]
+    }
+  ]
+}
